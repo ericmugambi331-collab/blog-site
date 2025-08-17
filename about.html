@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>About • My Blog</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-flex">
+      <h1 class="logo"><a href="/">My Blog</a></h1>
+      <nav class="nav">
+        <a href="index.html">Home</a>
+        <a href="privacy.html">Privacy</a>
+        <a href="terms.html">Terms</a>
+      </nav>
+    </div>
+  </header>
+  <main class="container">
+    <h2>About</h2>
+    <p>This is a simple blogging platform built with HTML, CSS, and JavaScript. It uses Firebase for Google login and Firestore to store posts.</p>
+  </main>
+  <footer class="site-footer">
+    <div class="container"><p>© <span id="year"></span> My Blog.</p></div>
+  </footer>
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>

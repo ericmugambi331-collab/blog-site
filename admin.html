@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Admin • My Blog</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="icon" href="img/favicon.ico" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-flex">
+      <h1 class="logo"><a href="/">My Blog</a></h1>
+      <nav class="nav">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+      </nav>
+      <div class="auth">
+        <button id="signOutBtn" class="btn btn-secondary" style="display:none">Sign out</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <h2>Admin Dashboard</h2>
+    <p>Only whitelisted admins can post.</p>
+    <form id="postForm" class="card">
+      <label>Title
+        <input type="text" id="title" required placeholder="Post title" />
+      </label>
+      <label>Cover Image URL (optional)
+        <input type="url" id="cover" placeholder="https://example.com/cover.jpg" />
+      </label>
+      <label>Tags (comma separated)
+        <input type="text" id="tags" placeholder="news, updates" />
+      </label>
+      <label>Content (Markdown supported)
+        <textarea id="content" rows="10" required placeholder="Write your post..."></textarea>
+      </label>
+      <button type="submit" class="btn">Publish</button>
+      <p id="status" class="muted"></p>
+    </form>
+
+    <h3>Existing Posts</h3>
+    <div id="postList" class="post-list"></div>
+  </main>
+
+  <script type="module" src="js/admin.js"></script>
+</body>
+</html>
